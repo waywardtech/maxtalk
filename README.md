@@ -1,5 +1,9 @@
 # MaxTalk
 
+[![CI](https://github.com/waywardtech/maxtalk/actions/workflows/ci.yml/badge.svg)](https://github.com/waywardtech/maxtalk/actions/workflows/ci.yml)
+
+<p align="center"><img src="app/icon-192.png" width="96" alt="MaxTalk pixel cat icon"></p>
+
 An offline-capable, Game Boy Color-inspired pixel cat companion PWA with continuous local sound recognition and synthesized cat voices.
 
 ## What it does
@@ -33,4 +37,4 @@ npm start
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MIT License](LICENSE) © 2026 Daniel Teixeira-Gomes.
