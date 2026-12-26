@@ -3,7 +3,7 @@
   "version": "1.0.0-alpha.1",
   "private": true,
   "scripts": {
-    "test": "node tests/core.test.js && node tests/listening.test.cjs",
+    "test": "node tests/core.test.js && node tests/listening.test.cjs && node tests/preview.test.cjs",
     "start": "node server.cjs"
   }
 }
